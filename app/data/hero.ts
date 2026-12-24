@@ -135,6 +135,6 @@ export const contact = {
   socials: [
     { label: "LinkedIn", handle: "Tausif Khan", href: "https://www.linkedin.com/in/tausif-khan-bb1a10352/" },
     { label: "Twitter", handle: "@TausifKhan37073", href: "https://x.com/TausifKhan37073" },
-    { label: "Instagram", handle: "@your_instagram_id", href: "https://www.instagram.com/your_instagram_id" },
+    { label: "Instagram", handle: "@co.webd", href: "https://www.instagram.com/co.webd?fqnt=OHB5enpseXoybDJn&utm_source=qr" },
   ],
 };
