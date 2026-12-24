@@ -81,7 +81,7 @@ export const projects = [
     image: "/images/game-zone.jpg",
     imagePosition: "center top",
     status: null as string | null,
-    link: { type: "live", href: "https://example.com/elite-game-zone" },
+    link: { type: "live", href: "https://gamezone-one-umber.vercel.app/" },
     description:
       "Built for a game zone business in Sejbahar, Raipur. The owner needed an online booking system with slot booking, so we built that together with a management and analytics system that records the zone's sales.",
   },
@@ -94,7 +94,7 @@ export const projects = [
     image: "/images/gupta-capitals.jpg",
     imagePosition: "center top",
     status: null as string | null,
-    link: { type: "github", href: "https://github.com/your-username/gupta-capitals" },
+    link: { type: "live", href: "https://gupta-cap.vercel.app/" },
     description:
       "A management app for Gupta Capitals, a real estate business in Raipur. Users can track their payment history, including payments made through Paytm and other services, and the app handles tenant management.",
   },
@@ -107,7 +107,7 @@ export const projects = [
     image: "/images/ntc.jpg",
     imagePosition: "center center",
     status: null as string | null,
-    link: { type: "github", href: "https://github.com/your-username/ntc" },
+    link: { type: "github", href: "https://github.com/tausif-lab/NTC" },
     description:
       "Built for a coaching institute and deployed locally on their own system. It gives them one central place to create question banks and to store and retrieve their question books. We added embeddings to search for similar questions, and indexing to make retrieval fast.",
   },
@@ -120,7 +120,7 @@ export const projects = [
     image: "/images/tech-cafe.jpg",
     imagePosition: "center top",
     status: "In progress" as string | null,
-    link: { type: "live", href: "https://example.com/tech-cafe" },
+    link: { type: "live", href: "https://tech-cafe-o336.vercel.app/" },
     description:
       "We are building this with the cafe at Chhattisgarh Institute of Technology, Raipur. Students pre-order their food, which reduces the crowd at the counter during the lunch break. The owner gets a CRM dashboard with detailed analytics, and can take and cancel orders from it.",
   },
